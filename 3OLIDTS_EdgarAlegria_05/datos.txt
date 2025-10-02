@@ -1,0 +1,14 @@
+Nombres: Edgar Alejandro
+Apellidos: Perez Alegria
+Edad: 20 anos
+Estatura: 1.56 cm
+Telefono: 9613779463
+Genero: Hombre
+
+Nombres: Edgar Alejandro
+Apellidos: Perez Alegria
+Edad: 20 anos
+Estatura: 1.56 cm
+Telefono: 9613779463
+Genero: Hombre
+
